@@ -25,4 +25,4 @@ MUIIconButton("customImage", style: .filled) {
 ```
 
 # Preview
-![Icon Button](https://github.com/aumChauhan/MaterialUIKit/assets/83302656/bf5781eb-0410-4e23-9c81-67251d580f51)
+![Icon](https://github.com/aumChauhan/MaterialUIKit/assets/83302656/b25ce000-8baf-4b4d-a7e3-a8f320e00509)
