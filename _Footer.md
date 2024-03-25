@@ -1,1 +1,1 @@
-© MaterialUIKit is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+© MaterialUIKit is licensed under the MIT License. See the [LICENSE](https://github.com/aumChauhan/MaterialUIKit/blob/main/LICENSE) file for details.
