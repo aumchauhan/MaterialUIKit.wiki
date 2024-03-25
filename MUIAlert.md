@@ -30,7 +30,7 @@ struct ContentView: View {
         }
         
         // MUIAlert
-        .mUIAlert(
+        .muiAlert(
             isPresented: $showAlert,
             title: "Alert Title",
             message: "This is a sample alert message.",
