@@ -10,7 +10,7 @@
 - `action`: The closure to execute when the button is pressed.
 
 # MUIButtonStyle
-Enumeration representing different styles for the `MUIButton`
+Enumeration representing different styles for the buttons
 
 - `.elevated`: A button with an elevated background and rounded corners.
 - `.filled`: A button with a filled background and rounded corners.
