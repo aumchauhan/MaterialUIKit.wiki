@@ -1,5 +1,5 @@
 # Overview
-- A SwiftUI button designed for floating action button (FAB) functionality with various initialization options. MUIIconButton provides the flexibility to create circular icon buttons with different styles, allowing you to choose from elevated, filled, tonal, or secondary background styles.
+- A SwiftUI button designed for floating action button (FAB) functionality with various initialization options. It provides the flexibility to create Android floating style buttons with different styles, allowing you to choose from elevated, filled, tonal, or secondary background styles.
 
 # Usage
 - To use `MUIFloatingButton`, create an instance by choosing the appropriate initialization option based on your design preferences.
