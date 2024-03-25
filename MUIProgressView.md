@@ -30,4 +30,4 @@ struct ContentView: View {
 ```
 
 # Preview
-![Progress View](https://github.com/aumChauhan/MaterialUIKit/assets/83302656/213e9200-74d5-4cce-b31b-4730d657aea5)
+![Progress](https://github.com/aumChauhan/MaterialUIKit/assets/83302656/54566928-fcd1-4a5e-bd1d-840c63ec749f)
