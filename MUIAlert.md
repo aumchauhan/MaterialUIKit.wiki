@@ -2,11 +2,11 @@
 - `MUIAlert` provides a convenient way to present a MaterialUI style alert over the current view.
 - `.muiAlert()` is an extension to the `View` protocol in SwiftUI, offering a modifier that can be applied to any view. This modifier presents a MaterialUI style alert with customizable parameters such as title, message, primary button title, and actions associated with primary and secondary buttons.
 
-## Usage
+# Usage
 
 - To use `MUIAlert`, apply the `muiAlert()` modifier to a SwiftUI view and provide the necessary parameters:
 
-## Parameters
+# Parameters
 
 - `isPresented: Binding<Bool>`: Binding to control the presentation state of the alert.
 - `title: String`: The title of the alert.
@@ -16,7 +16,7 @@
 - `secondaryButtonTitle: String?`: The title of the secondary button (optional).
 - `secondaryAction: (() -> Void)?`: The action to be executed when the secondary button is tapped (optional).
 
-## Example
+# Example
 
 ```swift
 struct ContentView: View {
