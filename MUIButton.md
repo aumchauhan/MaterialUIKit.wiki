@@ -9,7 +9,9 @@
 - `style`: The style of the button.
 - `action`: The closure to execute when the button is pressed.
 
-# ButtonStyles
+# MUIButtonStyle
+Enumeration representing different styles for the `MUIButton`
+
 - `.elevated`: A button with an elevated background and rounded corners.
 - `.filled`: A button with a filled background and rounded corners.
 - `.tonal`: A button with a tonal background and rounded corners.
