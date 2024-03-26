@@ -2,7 +2,7 @@
 - The `MUITimePicker` SwiftUI component provides a Material Design-style time picker with customizable appearance and behavior.
 
 # Usage
-- To use the `MUITimePicker`, you can add the `muiTimePicker` modifier to any SwiftUI view. 
+- To use the `MUITimePicker`, you can add the `muiTimePicker()` modifier to any SwiftUI view. 
 
 # Parameters
 - `isPresented`: A binding to control the presentation of the time picker.
