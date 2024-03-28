@@ -1,4 +1,5 @@
-![Social Preview 2](https://github.com/aumChauhan/MaterialUIKit/assets/83302656/d2c8a686-b3e0-4ddd-8a04-6142b607d6f4)
+
+![Social Preview For Wiki](https://github.com/aumChauhan/MaterialUIKit/assets/83302656/3e7a3ecb-3d6a-40c9-9f50-2f86e8066ca2)
 
 # Getting Started 
 Welcome! MaterialUIKit is a SwiftUI package that provides a set of user interface components inspired by Google's Material Design, this guide will help you quickly integrate MaterialUI components into your SwiftUI projects.
