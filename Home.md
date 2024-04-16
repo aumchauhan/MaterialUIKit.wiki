@@ -9,7 +9,7 @@ To install MaterialUIKit in your Xcode project, go to `File -> Swift Packages ->
 ```other
 https://github.com/aumChauhan/MaterialUIKit.git
 ```
-> NOTE: Make sure to add the latest version of MaterialUIKit [v1.2.0](https://github.com/aumChauhan/MaterialUIKit/releases/tag/1.2.0). 
+>NOTE: Make sure to add the latest version of MaterialUIKit [v1.2.0](https://github.com/aumChauhan/MaterialUIKit/releases/tag/1.2.0). 
 
 # Set Up
 - To quickly setup your SwiftUI app with MaterialUI components, initializes `MaterialUIKit.tint` with your preferred color theme:
