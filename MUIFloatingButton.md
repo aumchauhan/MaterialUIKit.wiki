@@ -1,26 +1,44 @@
 # Overview
-- A SwiftUI button designed for floating action button (FAB) functionality with various initialization options. It provides the flexibility to create Android floating style buttons with different styles, allowing you to choose from elevated, filled, tonal, or secondary background styles.
+
+- `MUIFloatingButton` is a SwiftUI component designed to present a Material-UI style floating action button (FAB) with customizable system symbols. 
 
 # Usage
-- To use `MUIFloatingButton`, create an instance by choosing the appropriate initialization option based on your design preferences.
+
+- You can use the `muiFloatingButton()` modifier on any SwiftUI view to add a floating action button with a specified system symbol, title, and action.
+
+```swift
+import SwiftUI
+import MaterialUIKit
+
+struct ContentView: View {
+    var body: some View {
+        VStack {
+            Text("Hello, MaterialUIKit!")
+        }
+        .muiFloatingButton(systemSymbol: "plus", title: "Add") {
+            print("Floating button tapped!")
+        }
+    }
+}
+```
 
 # Parameters
-- `systemSymbol`: SF Symbol string for system-provided icons.
+
+- `systemSymbol`: The SF Symbol string for system-provided icons.
 - `image`: Custom SwiftUI `Image` for a personalized button icon.
 - `title`: Optional title for a textual label beside the button.
 - `action`: The closure to execute when the button is pressed.
 
-# Example
+# Examples
+
+Here's how you can use `muiFloatingButton` with a SFSymbol:
+
 ```swift
-// Example with SF Symbol
-MUIFloatingButton(systemSymbol: "plus", title: "Add") {
-    // Action to perform when the button is pressed
+VStack {
+    Text("Hello, MaterialUIKit!")
 }
-
-
-// Example with custom image
-MUIFloatingButton(image: "customIcon", title: "Custom") {
-    // Action to perform when the button is pressed
+.muiFloatingButton(systemSymbol: "pencil", title: "Write") {
+    print("Custom floating button tapped!")
 }
 ```
 
