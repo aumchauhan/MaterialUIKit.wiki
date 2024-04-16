@@ -4,7 +4,7 @@
 
 # Usage
 
-To use `MUIBlankView`, you can embed any content within it, and it will automatically apply MaterialUIKit styling.
+- To use `MUIBlankView`, you can embed any content within it, and it will automatically apply MaterialUIKit styling.
 
 ```swift
 import SwiftUI
