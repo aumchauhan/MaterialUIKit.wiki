@@ -54,6 +54,9 @@ struct YourApp: App {
 ```
 - The `tint` property in `MaterialUIKit` allows you to define the color theme for your app. By default, it is set to `MUIColorThemes.pink`. However, you can customize it by choosing other available themes from `MUIColorThemes` or you can create your own custom themes.
 
+>**NOTE:**
+>**For best results and consistent styling across the app, it's recommended to wrap all MaterialUIKit components inside the `MUIBlankView` or `MUINavigationView`.**
+
 # Creating Custom Themes
 - To create a custom theme, you can define your own color palette conforming to the `MUIColorThemeProtocol` protocol. Here's an example of creating a custom theme:
 
@@ -109,6 +112,5 @@ Text("Hello")
   .foregroundStyle(.muiPrimaryTitle)
 ```
 
-
-
 >_Now you're all set to use MaterialUIKit components in your app's UI. Explore the available components and their usage in the MaterialUIKit documentation._
+
