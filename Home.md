@@ -54,9 +54,6 @@ struct YourApp: App {
 ```
 - The `tint` property in `MaterialUIKit` allows you to define the color theme for your app. By default, it is set to `MUIColorThemes.pink`. However, you can customize it by choosing other available themes from `MUIColorThemes` or you can create your own custom themes.
 
->**NOTE:**
->**For best results and consistent styling across the app, it's recommended to wrap all MaterialUIKit components inside the `MUIBlankView` or `MUINavigationView`.**
-
 # Creating Custom Themes
 - To create a custom theme, you can define your own color palette conforming to the `MUIColorThemeProtocol` protocol. Here's an example of creating a custom theme:
 
@@ -83,34 +80,5 @@ struct CustomColorTheme: MUIColorThemeProtocol {
 MaterialUIKit.tint = CustomColorTheme()
 
 ```
-
-# Color Palette Access
-
-- MaterialUIKit offers a set of predefined color palettes to style your SwiftUI components consistently. 
-
-- To access MaterialUIKit color palettes, we've added an extension to the `Color` type & `ShapeStyles` protocol. This allows you to use predefined colors directly in your SwiftUI views.
-
-**Accent Colors**
-- `.muiAccent`: Returns the accent color from the MaterialUIKit color palette.
-
-**Tonal Colors**
-- `.muiTonal`: Returns the tonal color suitable for various UI elements.
-
-**Background Colors**
-- `.muiBackground`: Returns the primary background color.
-- `.muiSecondaryBackground`: Returns the secondary background color.
-- `.muiTertiaryBackground`: Returns the tertiary background color.
-
-**Title Colors**
-- `.muiAccentTitle`: Returns the accent title color.
-- `.muiPrimaryTitle`: Returns the primary title color.
-- `.muiSecondaryTitle`: Returns the secondary title color.
-
-```swift
-
-Text("Hello")
-  .foregroundStyle(.muiPrimaryTitle)
-```
-
 >_Now you're all set to use MaterialUIKit components in your app's UI. Explore the available components and their usage in the MaterialUIKit documentation._
 
