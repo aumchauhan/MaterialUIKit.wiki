@@ -17,15 +17,25 @@ YourView()
 # Example
 
 ```swift
-MUITabBarView(selection: $selection) {
-    YourContentView()
-        .muiTabBarItem(systemImage: "house.fill", title: "Home", selection: $selection)
-
-    AnotherView()
-        .muiTabBarItem(systemImage: "heart.fill", title: "Favorites", selection: $selection)
-
-    YetAnotherView()
-        .muiTabBarItem(systemImage: "person.fill", title: "Profile", selection: $selection)
+struct MUITabViewSample: View {
+    
+    @State private var selection: MUITabBarItem = MUITabBarItem(systemImage: "house.fill", title: "Home")
+    
+    var body: some View {
+        MUITabBarView(selection: $selection) {
+            Text("Home")
+                .muiTabBarItem(systemImage: "house.fill", title: "Home", selection: $selection)
+            
+            Text("Favorites")
+                .muiTabBarItem(systemImage: "heart.fill", title: "Favorites", selection: $selection)
+            
+            Text("Profile")
+                .muiTabBarItem(systemImage: "person.fill", title: "Profile", selection: $selection)
+            
+            Text("Settings")
+                .muiTabBarItem(systemImage: "gear", title: "Settings", selection: $selection)
+        }
+    }
 }
 ```
 
